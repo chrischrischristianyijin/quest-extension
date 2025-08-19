@@ -1,0 +1,35 @@
+{
+  "name": "quest-extension-standalone",
+  "version": "1.0.0",
+  "description": "Quest Insight Collector - Standalone Browser Extension",
+  "type": "module",
+  "main": "popup.js",
+  "scripts": {
+    "build": "echo 'Extension built successfully'",
+    "package": "zip -r quest-extension.zip . -x '*.git*' 'node_modules/*' '*.DS_Store'",
+    "dev": "echo 'Extension development mode - load in Chrome extensions page'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "browser-extension",
+    "insights",
+    "quest",
+    "productivity"
+  ],
+  "author": "Quest Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/quest-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/quest-extension/issues"
+  },
+  "homepage": "https://github.com/your-username/quest-extension#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
